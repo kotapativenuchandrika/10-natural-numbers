@@ -1,1 +1,1 @@
-# 10-natural-numbers
+sum of first 10 natural numbers
